@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": [
+        "redef,transtipage,poly,surcharge",
+        "mypackage",
+        "final",
+        "extends vehicule",
+        "Classe generique",
+        "constructeur"
+    ]
+}

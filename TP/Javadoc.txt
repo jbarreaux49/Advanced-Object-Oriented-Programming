@@ -1,0 +1,21 @@
+javadoc -d ./doc *.java
+javadoc -sourcepath ./nomDuFichier -subpackages nom1 nom2 -d ./doc 
+indiquer tout les noms
+
+commentaire au dessus d'une classe :
+
+/**
+ * La classe MaClasse permet de…
+ * @author ThomasL9731
+ * @version 1.0
+ */
+
+
+commentaire au dessus d'une méthode
+/**
+ * Renvoie vrai si les paramètres…
+ * @param  x pour décrire le paramètre x
+ * @param  y pour décrire le paramètre y
+ * @param  z pour décrire le paramètre z
+ * @return pour décrire ce que renvoie la methode
+*/
